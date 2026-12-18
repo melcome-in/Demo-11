@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<!-- ── DOMAIN LOCK (anti-clone) — must stay the first script in <head> ── -->
+<script>
+(function(){
+  var h = location.hostname;
+  var ok = (h === 'digiwed161-sys.github.io') || /\.online$/.test(h) ||
+           h === 'localhost' || h === '127.0.0.1' || location.protocol === 'file:';
+  if(!ok){
+    document.documentElement.innerHTML = '';
+    location.replace('https://www.instagram.com/melcome.in/');
+  }
+})();
+</script>
+<title>Haniya Noor &amp; Rayyan Ahmed — Nikah Invitation</title>
+<meta name="description" content="In the name of Allah — Haniya Noor &amp; Rayyan Ahmed invite you to their Nikah and wedding reception on 25 July 2027 at Grand Orchid Convention Centre, Kozhikode, Kerala.">
+
+<!-- Social share / WhatsApp link preview -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Haniya Noor &amp; Rayyan Ahmed | Nikah Invitation">
+<meta property="og:description" content="25 July 2027 · Kozhikode — Your presence and duas are warmly requested.">
+<!-- Once the site has its final address, make og:image and twitter:image full https:// URLs: WhatsApp needs that to show the picture -->
+<meta property="og:image" content="og-thumb.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Haniya Noor weds Rayyan Ahmed — 25 July 2027">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Haniya Noor &amp; Rayyan Ahmed | Nikah Invitation">
+<meta name="twitter:image" content="og-thumb.jpg">
+
+<!-- Runtime origins -->
+<link rel="preconnect" href="https://imagedelivery.net" crossorigin>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="dns-prefetch" href="https://digiwed-media-broker.murshid161.workers.dev">
+<link rel="dns-prefetch" href="https://yaseen-jumana-wedding-default-rtdb.firebaseio.com">
+<link rel="dns-prefetch" href="https://www.gstatic.com">
+<link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+<link rel="dns-prefetch" href="https://pub-bc01cea1ca914ad8aba6c7541c55c7fb.r2.dev">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Didact+Gothic&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+  <!-- Firebase Compat SDK — deferred: the landing needs no Firebase (init runs on DOMContentLoaded) -->
+  <script defer src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+  <script defer src="https://www.gstatic.com/firebasejs/10.12.0/firebase-database-compat.js"></script>
+  <!-- PDF libraries are injected on the first tap of the footer PDF button (see ensurePdfLibs) -->
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- ── OPENING SCREEN ── -->
+<div id="opening">
+  <div class="open-line"><div class="open-text t0">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div></div>
+  <div class="open-line"><div class="open-text t1">— A Nikah Invitation —</div></div>
+  <div class="open-line"><div class="open-text t2">H &amp; R</div></div>
+  <div class="open-divider"></div>
+  <div class="open-line"><div class="open-text t3">25 · July · 2027</div></div>
+  <div class="open-line"><div class="open-text t4">الْحَمْدُ لِلَّٰه</div></div>
+  <button class="open-btn" onclick="enterSite()">Enter ↗</button>
+</div>
+
+<!-- ── NAV ── -->
+<nav>
+  <div class="nav-logo">H &amp; R</div>
+  <div class="nav-links">
+    <a href="#invitation">Invitation</a>
+    <a href="#details">Events</a>
+    <a href="#family">Family</a>
+  </div>
+</nav>
+
+<!-- ── HERO ── -->
+<section class="hero" id="home">
+  <!-- LEFT: Text -->
+  <div class="hero-left">
+    <div class="hl-eyebrow">Nikah Invitation · 2027</div>
+    <div class="hl-bismillah">
+      بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+      <span class="bm-sub">In the name of Allah, the Most Gracious, the Most Merciful</span>
+    </div>
+    <div class="hl-name-b">Haniya</div>
+    <span class="hl-amp">weds</span>
+    <div class="hl-name-g">Rayyan</div>
+    <div class="hl-tagline">Two hearts, one dua, and a lifetime to share</div>
+    <div class="hl-date-strip">
+      <div class="ds-item">
+        <span class="ds-val">25</span>
+        <span class="ds-lbl">Date</span>
+      </div>
+      <div class="ds-item">
+        <span class="ds-val">JUL</span>
+        <span class="ds-lbl">Month</span>
+      </div>
+      <div class="ds-item">
+        <span class="ds-val">2027</span>
+        <span class="ds-lbl">Year</span>
+      </div>
+      <div class="ds-item">
+        <span class="ds-val">KOZHIKODE</span>
+        <span class="ds-lbl">Kerala</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT: Photos -->
+  <div class="hero-right">
+    <div class="photo-slide active" data-slot="gallery_1">
+      <img class="photo-main slot-img" src="assets/images/couple.jpg" alt="Haniya Noor &amp; Rayyan Ahmed" style="display:block;z-index:2"/>
+      <div class="gallery-ph" style="display:none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg><span>PHOTO 1</span></div>
+      <button class="img-edit-btn no-pdf" onclick="openImageEditor('gallery_1')" title="Adjust photo (zoom / reposition)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.05" y2="16.05"/><line x1="8" y1="11" x2="14" y2="11"/><line x1="11" y1="8" x2="11" y2="14"/></svg></button>
+      <button class="img-delete-btn no-pdf" onclick="deleteSlotImage('gallery_1', this)" title="Remove photo">✕</button>
+      <div class="img-slot-add no-pdf" onclick="pickImage('gallery_1')"><div class="plus">+</div><span>ADD PHOTO</span></div>
+    </div>
+    <div class="photo-slide" data-slot="gallery_2">
+      <img class="photo-main slot-img" src="assets/images/bride.jpg" loading="lazy" alt="Bride in an embroidered maroon bridal outfit" style="display:block;z-index:2"/>
+      <div class="gallery-ph" style="display:none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg><span>PHOTO 2</span></div>
+      <button class="img-edit-btn no-pdf" onclick="openImageEditor('gallery_2')" title="Adjust photo (zoom / reposition)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.05" y2="16.05"/><line x1="8" y1="11" x2="14" y2="11"/><line x1="11" y1="8" x2="11" y2="14"/></svg></button>
+      <button class="img-delete-btn no-pdf" onclick="deleteSlotImage('gallery_2', this)" title="Remove photo">✕</button>
+      <div class="img-slot-add no-pdf" onclick="pickImage('gallery_2')"><div class="plus">+</div><span>ADD PHOTO</span></div>
+    </div>
+    <div class="photo-slide" data-slot="gallery_3">
+      <img class="photo-main slot-img" src="assets/images/groom.jpg" loading="lazy" alt="Groom in an embroidered sherwani" style="display:block;z-index:2"/>
+      <div class="gallery-ph" style="display:none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg><span>PHOTO 3</span></div>
+      <button class="img-edit-btn no-pdf" onclick="openImageEditor('gallery_3')" title="Adjust photo (zoom / reposition)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.05" y2="16.05"/><line x1="8" y1="11" x2="14" y2="11"/><line x1="11" y1="8" x2="11" y2="14"/></svg></button>
+      <button class="img-delete-btn no-pdf" onclick="deleteSlotImage('gallery_3', this)" title="Remove photo">✕</button>
+      <div class="img-slot-add no-pdf" onclick="pickImage('gallery_3')"><div class="plus">+</div><span>ADD PHOTO</span></div>
+    </div>
+    <div class="photo-slide" data-slot="gallery_4">
+      <img class="photo-main slot-img" src="assets/images/sherwani.jpg" loading="lazy" alt="Cream wedding sherwani framed by flowers" style="display:block;z-index:2"/>
+      <div class="gallery-ph" style="display:none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg><span>PHOTO 4</span></div>
+      <button class="img-edit-btn no-pdf" onclick="openImageEditor('gallery_4')" title="Adjust photo (zoom / reposition)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.05" y2="16.05"/><line x1="8" y1="11" x2="14" y2="11"/><line x1="11" y1="8" x2="11" y2="14"/></svg></button>
+      <button class="img-delete-btn no-pdf" onclick="deleteSlotImage('gallery_4', this)" title="Remove photo">✕</button>
+      <div class="img-slot-add no-pdf" onclick="pickImage('gallery_4')"><div class="plus">+</div><span>ADD PHOTO</span></div>
+    </div>
+    <div class="photo-slide" data-slot="gallery_5">
+      <img class="photo-main slot-img" src="assets/images/stage.jpg" loading="lazy" alt="Wedding stage dressed with flowers and drapery" style="display:block;z-index:2"/>
+      <div class="gallery-ph" style="display:none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg><span>PHOTO 5</span></div>
+      <button class="img-edit-btn no-pdf" onclick="openImageEditor('gallery_5')" title="Adjust photo (zoom / reposition)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.05" y2="16.05"/><line x1="8" y1="11" x2="14" y2="11"/><line x1="11" y1="8" x2="11" y2="14"/></svg></button>
+      <button class="img-delete-btn no-pdf" onclick="deleteSlotImage('gallery_5', this)" title="Remove photo">✕</button>
+      <div class="img-slot-add no-pdf" onclick="pickImage('gallery_5')"><div class="plus">+</div><span>ADD PHOTO</span></div>
+    </div>
+    <div class="photo-overlay"></div>
+    <div class="photo-nav">
+      <div class="pn-dot active" data-p="0"></div>
+      <div class="pn-dot" data-p="1"></div>
+      <div class="pn-dot" data-p="2"></div>
+      <div class="pn-dot" data-p="3"></div>
+      <div class="pn-dot" data-p="4"></div>
+    </div>
+    <div class="photo-counter" id="photoCounter">01 / 05</div>
+  </div>
+
+  <div class="scroll-ind">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ── EDITORIAL BAND ── -->
+<div class="editorial-band">
+  <div class="marquee-track">
+    <span class="marquee-item">Haniya Noor <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">Rayyan Ahmed <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">Nikah · 25 July 2027 <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">Wedding Reception · 25 July 2027 <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">Kozhikode <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">Haniya Noor <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">Rayyan Ahmed <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">Nikah · 25 July 2027 <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">Wedding Reception · 25 July 2027 <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">Kozhikode <span class="marquee-sep">✦</span></span>
+  </div>
+</div>
+
+<!-- ── INVITATION NOTE (the couple's own words) ── -->
+<section class="invite-note" id="invitation">
+  <div class="inv-inner reveal">
+    <div class="inv-mark">✦</div>
+    <p class="inv-body">
+      With hearts full of gratitude,<br>
+      we invite you to share our joy<br>
+      <em>as two families become one.</em>
+    </p>
+    <div class="inv-rule"></div>
+    <p class="inv-sign">Haniya &amp; Rayyan</p>
+  </div>
+</section>
+
+<!-- ── COUNTDOWN ── -->
+<div class="cd-band reveal">
+  <div class="cd-title" id="cdLabel">Until we say Qubool Hai</div>
+  <div class="cd-grid">
+    <div class="cd-cell"><div class="cd-num" id="cd-days">00</div><span class="cd-lbl">Days</span></div>
+    <div class="cd-cell"><div class="cd-num" id="cd-hours">00</div><span class="cd-lbl">Hours</span></div>
+    <div class="cd-cell"><div class="cd-num" id="cd-mins">00</div><span class="cd-lbl">Mins</span></div>
+    <div class="cd-cell"><div class="cd-num" id="cd-secs">00</div><span class="cd-lbl">Secs</span></div>
+  </div>
+</div>
+
+<!-- ── DETAILS SECTION ── -->
+<section class="details-section" id="details">
+  <div class="details-inner">
+    <div class="reveal">
+      <p class="s-label">The Celebrations</p>
+      <h2 class="s-title">One blessed day,<br><em>two celebrations</em></h2>
+      <div class="s-rule"></div>
+    </div>
+
+    <div class="ev-list">
+
+      <!-- 01 — NIKAH -->
+      <article class="ev-card reveal">
+        <span class="ev-num">01</span>
+        <p class="ev-kicker">Sunday · 25 July 2027</p>
+        <h3 class="ev-name">Nikah</h3>
+        <div class="udc-card">
+          <div class="udc-row">
+            <div class="udc-icon-box">🕌</div>
+            <div class="udc-text">
+              <span class="udc-label">TIME</span>
+              <span class="udc-val-main">Nikah — 11:00 AM</span>
+            </div>
+          </div>
+          <div class="udc-divider"></div>
+          <div class="udc-row">
+            <div class="udc-icon-box">📍</div>
+            <div class="udc-text">
+              <span class="udc-label">VENUE</span>
+              <span class="udc-val-main">Grand Orchid Convention Centre</span>
+              <span class="udc-val-sub">Kozhikode, Kerala</span>
+            </div>
+          </div>
+        </div>
+        <div class="udc-actions">
+          <a class="udc-btn udc-btn-primary" href="https://www.google.com/maps/search/?api=1&amp;query=Grand+Orchid+Convention+Centre%2C+Kozhikode%2C+Kerala" target="_blank" rel="noopener">📍 &nbsp; GET DIRECTIONS</a>
+          <a class="udc-btn udc-btn-secondary" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Nikah+%E2%80%94+Haniya+Noor+%26+Rayyan+Ahmed&amp;dates=20270725T053000Z/20270725T080000Z&amp;location=Grand+Orchid+Convention+Centre%2C+Kozhikode%2C+Kerala" target="_blank" rel="noopener">📅 &nbsp; ADD TO CALENDAR</a>
+        </div>
+      </article>
+
+      <!-- 02 — RECEPTION -->
+      <article class="ev-card ev-card-hero reveal">
+        <span class="ev-num">02</span>
+        <p class="ev-kicker">Sunday · 25 July 2027</p>
+        <h3 class="ev-name">Wedding Reception</h3>
+        <div class="udc-card">
+          <div class="udc-row">
+            <div class="udc-icon-box">🕡</div>
+            <div class="udc-text">
+              <span class="udc-label">TIME</span>
+              <span class="udc-val-main">6:30 PM onwards</span>
+            </div>
+          </div>
+          <div class="udc-divider"></div>
+          <div class="udc-row">
+            <div class="udc-icon-box">📍</div>
+            <div class="udc-text">
+              <span class="udc-label">VENUE</span>
+              <span class="udc-val-main">Grand Orchid Convention Centre</span>
+              <span class="udc-val-sub">Kozhikode, Kerala</span>
+            </div>
+          </div>
+        </div>
+        <div class="udc-actions">
+          <a class="udc-btn udc-btn-primary" href="https://www.google.com/maps/search/?api=1&amp;query=Grand+Orchid+Convention+Centre%2C+Kozhikode%2C+Kerala" target="_blank" rel="noopener">📍 &nbsp; GET DIRECTIONS</a>
+          <a class="udc-btn udc-btn-secondary" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Wedding+Reception+%E2%80%94+Haniya+Noor+%26+Rayyan+Ahmed&amp;dates=20270725T130000Z/20270725T160000Z&amp;location=Grand+Orchid+Convention+Centre%2C+Kozhikode%2C+Kerala" target="_blank" rel="noopener">📅 &nbsp; ADD TO CALENDAR</a>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="ev-contact reveal">
+      For any assistance, kindly reach us on
+      <a href="https://wa.me/910000000001?text=Assalamu%20Alaikum%2C%20regarding%20the%20wedding%20invitation" target="_blank" rel="noopener">+91 00000 00001</a>
+      <span class="ev-contact-or">or</span>
+      <a href="https://wa.me/910000000002?text=Assalamu%20Alaikum%2C%20regarding%20the%20wedding%20invitation" target="_blank" rel="noopener">+91 00000 00002</a>
+      <span class="ev-contact-who">(demo numbers)</span>
+    </p>
+
+  </div>
+</section>
+
+<!-- ── FAMILY SECTION ── -->
+<section class="family-section" id="family">
+  <div class="family-inner">
+    <div class="reveal">
+      <p class="s-label">Two Homes, One Dua</p>
+      <h2 class="s-title" style="color:#fff">Brought together<br><em>by our families</em></h2>
+      <div class="s-rule"></div>
+    </div>
+    <div class="family-grid">
+      <!-- BRIDE -->
+      <div class="fam-block reveal reveal-d1">
+        <div class="fb-role">Bride</div>
+        <div class="fb-name">Haniya<br>Noor</div>
+        <div class="fb-details">
+          Daughter of<br>
+          <strong>Abdul Kareem<br>&amp; Safiya Abdul Kareem</strong><br>
+          Kozhikode, Kerala<br><br>
+          With the love and duas of<br>
+          her brothers, sisters<br>
+          &amp; cousins
+        </div>
+        <div class="fb-gp">
+          With the blessings of<br>
+          her grandparents<br>
+          and all the elders
+        </div>
+      </div>
+
+      <!-- CENTER -->
+      <div class="fam-center reveal">
+        <div class="fc-line"></div>
+        <div class="fc-ring"><div class="fc-inner">✦</div></div>
+        <div class="fc-line"></div>
+      </div>
+
+      <!-- GROOM -->
+      <div class="fam-block reveal reveal-d2">
+        <div class="fb-role">Groom</div>
+        <div class="fb-name">Rayyan<br>Ahmed</div>
+        <div class="fb-details">
+          Son of<br>
+          <strong>Mohammed Ahmed<br>&amp; Ayesha Mohammed</strong><br>
+          Kozhikode, Kerala<br><br>
+          With the love and duas of<br>
+          his brothers, sisters<br>
+          &amp; cousins
+        </div>
+        <div class="fb-gp">
+          With the blessings of<br>
+          his grandparents<br>
+          and all the elders
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ── FAMILY BLESSING ── -->
+<section class="family-blessing">
+  <div class="fbl-inner reveal">
+    <p class="s-label" style="text-align:center">With Gratitude</p>
+    <h2 class="s-title" style="text-align:center">Surrounded by<br><em>love and duas</em></h2>
+    <div class="s-rule" style="margin:16px auto"></div>
+    <div class="fbl-divider"></div>
+    <div class="fbl-photo-wrap" data-slot="blessing">
+      <img class="slot-img" src="assets/images/blessing.jpg" loading="lazy" alt="Bride receiving the blessings of an elder" style="display:block;z-index:2"/>
+      <div class="gallery-ph fbl-ph" style="display:none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg><span>FAMILY PHOTO</span></div>
+      <button class="img-edit-btn no-pdf" onclick="openImageEditor('blessing')" title="Adjust photo (zoom / reposition)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.05" y2="16.05"/><line x1="8" y1="11" x2="14" y2="11"/><line x1="11" y1="8" x2="11" y2="14"/></svg></button>
+      <button class="img-delete-btn no-pdf" onclick="deleteSlotImage('blessing', this)" title="Remove photo">✕</button>
+      <div class="img-slot-add no-pdf" onclick="pickImage('blessing')"><div class="plus">+</div><span>ADD PHOTO</span></div>
+      <div class="fbl-overlay">
+        <div class="fbl-caption" style="font-size:clamp(20px,3.5vw,26px);margin-bottom:2px;">Barakallah!</div>
+        <div class="fbl-caption" style="font-size:clamp(16px,3vw,22px);margin-bottom:6px;">Haniya &amp; Rayyan</div>
+        <div class="fbl-sub">With the prayers of everyone we love</div>
+      </div>
+    </div>
+    <div class="fbl-divider"></div>
+    <p class="fbl-quote">
+      "And of His signs is that He created for you mates from among yourselves, that you may find tranquillity in them — <em>and He placed between you affection and mercy.</em>"<br>
+      — Qur'an [30:21]
+    </p>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="ft-left">
+    With love &amp; duas<br>
+    25 July 2027<br>
+    Kozhikode
+  </div>
+  <div class="ft-center">Haniya Noor &amp; Rayyan Ahmed</div>
+  <div class="ft-right">
+    Kozhikode<br>
+    Kerala
+  </div>
+  <div class="card-dl-row">
+    <a id="cardDownloadBtn" class="no-pdf" href="wedding-card.jpg"
+       download="Haniya-and-Rayyan-Wedding-Card.jpg" onclick="cardDownloadHint()"
+       target="_blank" rel="noopener">↓ Save the Wedding Card</a>
+  </div>
+
+  <div class="footer-credit-row">
+    <button id="pdfDownloadBtn" type="button" onclick="downloadInvitePDF()" class="no-pdf" aria-label="Download invitation as PDF" title="Save as PDF" style="background:none;border:none;cursor:pointer;opacity:.55;padding:8px;display:inline-flex;align-items:center;justify-content:center;transition:opacity .25s">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="color:var(--goldl)"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>
+    </button>
+  </div>
+
+  <!-- Closing CTA: always the last thing on the page -->
+  <p class="footer-cta">Need an invitation website like this? <span>DM <a href="https://www.instagram.com/melcome.in/" target="_blank" rel="noopener noreferrer">@melcome.in</a></span></p>
+</footer>
+
+
+<script src="js/main.js"></script>
+
+<!-- ADMIN / TOAST / BGM-UPLOAD UI -->
+<div id="adminBar" class="no-pdf">ADMIN MODE — UPLOAD PHOTOS &amp; BGM<button onclick="exitAdmin()">EXIT</button></div>
+<div id="pinModal" class="no-pdf">
+  <div class="pin-box">
+    <div class="pin-title">ADMIN ACCESS</div>
+    <input id="pinInput" type="password" placeholder="PIN" autocomplete="off"/>
+    <div>
+      <button class="wish-admin-btn" onclick="checkPin()">ENTER</button>
+      <button class="wish-admin-btn" onclick="closePin()" style="margin-right:0">CANCEL</button>
+    </div>
+  </div>
+</div>
+<div id="imgEditModal" class="no-pdf">
+  <div class="ie-box">
+    <div class="ie-title">Adjust photo</div>
+    <div class="ie-frame" id="ieFrame">
+      <img id="ieImg" crossorigin="anonymous" alt="Photo being adjusted"/>
+      <div class="ie-grid"></div>
+    </div>
+    <div class="ie-hint">Drag to reposition &middot; pinch or use &minus; / + to zoom</div>
+    <div class="ie-zoom">
+      <button type="button" class="ie-zbtn" onclick="ieZoomBy(-0.1)" aria-label="Zoom out">&minus;</button>
+      <input id="ieZoom" type="range" min="1" max="3" step="0.01" value="1" aria-label="Zoom" oninput="ieSetZoom(this.value)"/>
+      <button type="button" class="ie-zbtn" onclick="ieZoomBy(0.1)" aria-label="Zoom in">+</button>
+    </div>
+    <div class="ie-zval" id="ieZoomVal">100%</div>
+    <div class="ie-actions">
+      <button class="wish-admin-btn" onclick="saveImageEdit()">SAVE</button>
+      <button class="wish-admin-btn" onclick="resetImageEdit()">RESET</button>
+      <button class="wish-admin-btn" onclick="replacePhotoFromEditor()">REPLACE PHOTO</button>
+      <button class="wish-admin-btn" onclick="closeImageEditor()">CANCEL</button>
+    </div>
+  </div>
+</div>
+<div class="toast no-pdf" id="toast"></div>
+
+<button id="bgmUploadBtn" class="no-pdf" onclick="document.getElementById('bgmFileInput').click()" title="Upload BGM">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/><line x1="19" y1="1" x2="19" y2="7"/><line x1="16" y1="4" x2="22" y2="4"/></svg>
+</button>
+<input type="file" id="bgmFileInput" accept="audio/*" style="display:none" onchange="onBgmFileSelected(this)"/>
+<div id="bgmProgOverlay" class="no-pdf"><div id="bgmProgLabel">UPLOADING BGM…</div><div id="bgmProgBar"><div id="bgmProgFill"></div></div></div>
+
+<!-- Background Music — the YouTube track (BGM_YOUTUBE_ID) plays through the
+     hidden IFrame player below; the <audio> element is the fallback, its src
+     set by JS from Firebase and uploaded via ADMIN. -->
+<audio id="bgMusic" loop preload="auto"></audio>
+<div id="bgmYtWrap" class="no-pdf" aria-hidden="true"><div id="bgmYt"></div></div>
+
+<button id="musicToggle" class="no-pdf" title="Toggle Music" style="position:fixed;bottom:28px;left:24px;z-index:600;width:46px;height:46px;border-radius:50%;border:1px solid rgba(201,162,118,0.5);background:rgba(91,34,49,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:0 2px 12px rgba(0,0,0,0.2);cursor:pointer;display:none;align-items:center;justify-content:center;padding:0;-webkit-appearance:none;appearance:none;outline:none;">
+<svg id="musicIconOn" width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="display:block;">
+  <path d="M9 18V6l12-3v12" stroke="#f3e2d0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="6" cy="18" r="3" stroke="#f3e2d0" stroke-width="2"/>
+  <circle cx="18" cy="15" r="3" stroke="#f3e2d0" stroke-width="2"/>
+</svg>
+<svg id="musicIconOff" width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="display:none;">
+  <path d="M9 18V6l12-3v12" stroke="#999" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="6" cy="18" r="3" stroke="#999" stroke-width="2"/>
+  <circle cx="18" cy="15" r="3" stroke="#999" stroke-width="2"/>
+  <line x1="3" y1="3" x2="21" y2="21" stroke="#999" stroke-width="2" stroke-linecap="round"/>
+</svg>
+</button>
+
+<script src="js/music.js"></script>
+</body>
+</html>
